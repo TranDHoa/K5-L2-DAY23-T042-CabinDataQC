@@ -1,0 +1,55 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+dms,cab_9003,100-239,end_nho_hon_start,cao,DMS,dòng 5: end < start
+dms,cab_9004,48-53,su_kien_qua_ngan,cao,DMS,dòng 6: eyes_closed 6 frame
+oms,2,ann=10;13,trung_ghe,cao,Bài 1,"ghế S3: ['adult', 'adult']"
+oms,5,ann=29,tre_ghe_lai,cao,Bài 1,TRE O GHE LAI
+oms,6,ann=32,thieu_thuoc_tinh,cao,Bài 1,THIEU belt
+hoso,cab_2018.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C012: phiếu đã rút
+hoso,cab_2030.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C015: chưa tick lien_he
+hoso,cab_2046.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C012: phiếu đã rút
+hoso,cab_2048.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C015: chưa tick lien_he
+hoso,cab_2062.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C015: chưa tick lien_he
+hoso,cab_2071.mp4,consent_id,thieu_phieu,cao,Ô 2,Clip thật chưa có phiếu
+hoso,cab_2092.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C012: phiếu đã rút
+hoso,cab_2094.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C012: phiếu đã rút
+hoso,cab_2097.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C012: phiếu đã rút
+hoso,cab_2115.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C015: chưa tick lien_he
+hoso,cab_2119.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C012: phiếu đã rút
+hoso,syn_0001.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm trong test
+hoso,syn_0002.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm trong test
+hoso,P003,split,ro_ri_nguoi,cao,Ô 3,Cùng người trong train và test
+hoso,ma_tran,khau_trang|nang_gat,o_thieu,tb,Ô 1,0/5 clip thật
+hoso,ma_tran,khau_trang|ham,o_thieu,tb,Ô 1,3/5 clip thật
+hoso,ma_tran,khong|ham,o_thieu,tb,Ô 1,0/5 clip thật
+dms,cab_9001,156-213,su_kien_vs_frame,cao,DMS,yawn không khớp mouth=yawn
+dms,cab_9001,56-113,frame_thieu_su_kien,cao,DMS,Thiếu event yawn
+dms,cab_9002,80-123,frame_thieu_su_kien,cao,DMS,Thiếu event eyes_closed
+dms,cab_9003,100-239,frame_thieu_su_kien,cao,DMS,Thiếu event phone
+dms,cab_9004,48-53,su_kien_vs_frame,cao,DMS,eyes_closed không khớp eye=closed
+dms,cab_9004,120-159,su_kien_vs_frame,cao,DMS,eyes_closed không khớp eye=closed
+dms,cab_9004,142-159,ear_vs_nhan,tb,Bài 3,mattrai: EAR thấp hơn 0.1350 (45% x trung vị 0.2999) khi eye=open
+dms,cab_9004,142-159,ear_vs_nhan,tb,Bài 3,matphai: EAR thấp hơn 0.1375 (45% x trung vị 0.3055) khi eye=open
+dms,cab_9002,160-190,dao_trai_phai,cao,Bài 3,Nghi đảo trái/phải mắt hoặc lông mày
+dms,cab_9003,300-310,occ_va_out,cao,Bài 3,Điểm vừa Occluded vừa Outside
+dms,cab_9003,40-49,trung_point_id,cao,Bài 3,Point ID lặp
+oms,3,ann=19,thieu_mat_na,cao,Bài 2,Ghế S4 thiếu mask diagonal
+oms,8,ann=43,thieu_mat_na,cao,Bài 2,Ghế S1 thiếu mask diagonal
+oms,9,ann=49;48,mat_na_phu_tay,tb,Bài 2,Mask phủ cổ tay 10
+oms,13,ann=73,thieu_mat_na,cao,Bài 2,Ghế S4 thiếu mask diagonal
+oms,10,ann=54,pose_dao_lr,tb,Bài 4,"Nghi đảo trái/phải: 7/6,13/12"
+oms,12,ann=69,pose_thieu_scope,cao,Bài 4,"Chỉ 5 điểm Visible, thiếu UNCERTAIN_SCOPE"
+hoso,cab_2006.mp4,ghi_chu,danh_tinh_gps_nang_cao,cao,Ô 2,Phát hiện cặp tọa độ địa lý
+hoso,Le_Thi_Hoa_dms02.mp4,file,danh_tinh_ten_nang_cao,cao,Ô 2,Nghi vấn thông tin họ tên thật
+dms,cab_9002,,lech_kich_ban,tb,DMS,"DMS-03: eyes_closed: ky_vong=2, thuc_te=1"
+dms,cab_9003,,lech_kich_ban,tb,DMS,"DMS-02: phone: ky_vong=1, thuc_te=0"
+dms,cab_9004,,lech_kich_ban,tb,DMS,"DMS-07: eyes_closed: ky_vong=1, thuc_te=2"
+oms,1,ann=4,ghe_tre_khong_tre,thap,Bài 1,Ghế trẻ em không có trẻ được gán nhãn. Cần kiểm tra ghế trống hay thiếu person.
+oms,2,ann=13,seat_theo_hong,tb,Bài 4,"Nhan seat=S3, hong nam tai S4"
+oms,3,ann=19,seat_theo_hong,tb,Bài 4,"Nhan seat=S4, hong nam tai S5"
+oms,13,ann=73,belt_khong_can_cu,tb,Bài 2,Belt=fastened nhưng cả hai vai không Visible và thiếu mask dây chéo
+oms,15,ann=83,ghe_tre_khong_tre,thap,Bài 1,Ghế trẻ em không có trẻ được gán nhãn. Cần kiểm tra ghế trống hay thiếu person.
+oms,16,ann=88,ghe_tre_khong_tre,thap,Bài 1,Ghế trẻ em không có trẻ được gán nhãn. Cần kiểm tra ghế trống hay thiếu person.
+dms,cab_9001,150-151,nhay_diem,tb,Bài 3,Skeleton dịch chuyển trên 10% chiều rộng mặt giữa hai frame liên tiếp
+dms,cab_9002,160-160,nhay_diem,tb,Bài 3,Skeleton dịch chuyển trên 10% chiều rộng mặt giữa hai frame liên tiếp
+dms,cab_9002,191-191,nhay_diem,tb,Bài 3,Skeleton dịch chuyển trên 10% chiều rộng mặt giữa hai frame liên tiếp
+dms,cab_9004,260-260,diem_ngoai_hop,tb,Bài 3,Landmark nằm ngoài bounding box khuôn mặt

@@ -1,0 +1,11 @@
+test,description,expected_rule,actual_rule,expected_flags,actual_flags,result
+F01,Real thieu phieu,thieu_phieu,thieu_phieu,1,1,PASS
+F02,Ma phieu khong ton tai,phieu_khong_ton_tai,phieu_khong_ton_tai,1,1,PASS
+F03,Phieu sai nguoi,phieu_sai_nguoi,phieu_sai_nguoi,1,1,PASS
+F04,Phieu da rut,phieu_khong_hop_le,phieu_khong_hop_le,1,1,PASS
+F05,Phieu thieu tick rut_lai,phieu_khong_hop_le,phieu_khong_hop_le,1,1,PASS
+P01,Synth khong phieu,,,0,0,PASS
+P02,Real dung phieu C1,,,0,0,PASS
+P03,Real P002 dung phieu C2,,,0,0,PASS
+P04,Clip khac cung nguoi dung C1,,,0,0,PASS
+P05,Synthetic khong phieu,,,0,0,PASS
